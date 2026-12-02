@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -292,6 +293,15 @@ a{
   font-weight:500;
 }
 
+.property-heading a{
+  transition:color .2s ease;
+}
+
+.property-heading a:hover,
+.property-heading a:focus-visible{
+  color:var(--muted);
+}
+
 
 /* ----------------------------------
    PROPERTY BODY
@@ -394,11 +404,13 @@ a{
   transition:transform .2s ease;
 }
 
-.property-link:hover{
+.property-link:hover,
+.property-link:focus-visible{
   border-color:var(--ink);
 }
 
-.property-link:hover::after{
+.property-link:hover::after,
+.property-link:focus-visible::after{
   transform:translateX(5px);
 }
 
@@ -812,7 +824,9 @@ a{
         </div>
 
         <h1 class="property-heading">
-          The Narrative Forces Doctrine
+          <a href="https://thenarrativeforces.com/">
+            The Narrative Forces Doctrine
+          </a>
         </h1>
 
       </div>
@@ -867,17 +881,12 @@ a{
           </div>
 
 
-          <!--
-          WHEN THENARRATIVEFORCES.COM IS LIVE,
-          REMOVE THE COMMENT MARKS AROUND THIS LINK:
-
           <a
             class="property-link"
-            href="https://www.thenarrativeforces.com"
+            href="https://thenarrativeforces.com/"
           >
             Explore Narrative Forces
           </a>
-          -->
 
         </div>
 
